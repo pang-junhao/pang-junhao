@@ -1,8 +1,11 @@
 ## Hi, I'm Pang Jun Hao 👋
 
 🎓 Computer Science Student based in Subang Jaya, Malaysia
-💻 Learning to build real-world projects
+
+💻 Currently learning to build real-world projects
+
 🌱 Currently learning: C#, MySQL, JavaScript & Python 
+
 🎯 Goal: Land my first cybersecurity internship  
 
 ## 📌 Featured Projects
